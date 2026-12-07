@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "21.1.1"
+  version: "21.1.2"
 
 package:
   name: approval-utilities
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/approval-utilities/approval_utilities-${{ version }}.tar.gz
-  sha256: 7a2bc6383a1721bdc8ecd4330fb488a728f673e7f4e933318cb08ae60a437d37
+  sha256: b3b65a4df3286ce6783bd00e0a36785faed18e0f6b265b0afe595fb86a47bb7c
 
 build:
   number: 0
